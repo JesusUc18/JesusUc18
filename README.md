@@ -19,20 +19,18 @@
 
 ## ➤ Sobre mí
 
-Soy **Jesús Omar Uc Domínguez**, estudiante de **Desarrollo de Software y Negocios Digitales** en el Tecnológico de Software (2025–2027). Tengo gran capacidad de aprendizaje autónomo y me enfoco en entender el "por qué" antes que el "cómo": me gusta descomponer problemas complejos, tomar decisiones basadas en análisis y construir soluciones prácticas más que solo código que funcione.
+Soy **Jesús Omar Uc Domínguez**, estudiante de **Desarrollo de Software y Negocios Digitales** en el Tecnológico de Software (2025–2027). Tengo gran capacidad de aprendizaje autónomo y me enfoco en entender el "por qué" antes que el "cómo", me gusta descomponer problemas complejos, tomar decisiones basadas en análisis y construir soluciones prácticas más que solo código que funcione.
 
 Vengo de una formación técnica amplia gracias a certificaciones en **Cisco Networking Academy**, **AWS Academy** y **DataCamp**, y hoy estoy llevando esa base hacia el desarrollo backend, la nube y el diseño de sistemas.
 
-- 🎓 Cursando **Desarrollo de Software y Negocios Digitales** — enfoque actual en Fundamentos de Programación, Álgebra aplicada y Git/GitHub
+- 🎓 Cursando **Desarrollo de Software y Negocios Digitales** - Tecnológico de Software
 - ☁️ Formación en **AWS Cloud** (Foundations · Operations · Developing) y **Generative AI Foundations**
 - 🌐 Base en **redes y Linux** vía Cisco Networking Academy (Python Essentials 1 & 2, Network Technician Career Path, Linux Unhatched)
 - 📊 Gusto por el **análisis de datos**: me atrae convertir datos crudos en información útil usando **SQL** y **Power BI**, y entender el negocio detrás de los números
 - 🧩 Fuera del código: resolución de acertijos lógicos y speedcubing (Cubo de Rubik), y lectura sobre desarrollo personal y mentalidad de crecimiento
-- 🕹️ Participé en **Global Games Jam 2025** (videojuego bajo límites estrictos de tiempo) y **Mérida TechWeek 2025** (proyecto con potencial de Web3 sobre Starknet)
 
 ## ✺ Actualmente aprendiendo
 
-- Fundamentos de **álgebra aplicada a programación** y lógica computacional
 - **JavaScript** y desarrollo web (HTML/CSS) más allá de lo básico
 - Buenas prácticas de **Git y control de versiones** en proyectos colaborativos
 - Profundizando en **SQL, bases de datos relacionales y análisis de datos** con Power BI
