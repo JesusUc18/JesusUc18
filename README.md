@@ -17,6 +17,10 @@
 
 <br/>
 
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,50:2563EB,100:7C3AED&height=4" width="100%"/>
+</div>
+
 ## ➤ Sobre mí
 
 Soy **Jesús Omar Uc Domínguez**, estudiante de **Desarrollo de Software y Negocios Digitales** en el Tecnológico de Software (2025–2027). Tengo gran capacidad de aprendizaje autónomo y me enfoco en entender el "por qué" antes que el "cómo", me gusta descomponer problemas complejos, tomar decisiones basadas en análisis y construir soluciones prácticas más que solo código que funcione.
@@ -29,6 +33,46 @@ Vengo de una formación técnica amplia gracias a certificaciones en **Cisco Net
 - 📊 Gusto por el **análisis de datos**: me atrae convertir datos crudos en información útil usando **SQL** y **Power BI**, y entender el negocio detrás de los números
 - 🧩 Fuera del código: resolución de acertijos lógicos y speedcubing (Cubo de Rubik), y lectura sobre desarrollo personal y mentalidad de crecimiento
 
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,50:2563EB,100:7C3AED&height=4" width="100%"/>
+</div>
+
+## ✦ Stack tecnológico
+ 
+<div align="center">
+<img src="https://skillicons.dev/icons?i=java,spring,python,cs,dotnet,js,html,css,aws,git,github,linux,windows,vscode,visualstudio,idea,postgres,godot" />
+<br/><br/>
+ 
+![Java](https://img.shields.io/badge/-Java-000000?style=flat-square&logo=openjdk&logoColor=F89820)
+![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-000000?style=flat-square&logo=spring&logoColor=6DB33F)
+![Python](https://img.shields.io/badge/-Python-000000?style=flat-square&logo=python&logoColor=3776AB)
+![C%23](https://img.shields.io/badge/-C%23-000000?style=flat-square&logo=csharp&logoColor=239120)
+![.NET](https://img.shields.io/badge/-.NET-000000?style=flat-square&logo=dotnet&logoColor=512BD4)
+![Godot](https://img.shields.io/badge/-Godot-000000?style=flat-square&logo=godotengine&logoColor=478CBF)
+![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/-HTML5-000000?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/-CSS3-000000?style=flat-square&logo=css3&logoColor=1572B6)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Power BI](https://img.shields.io/badge/-Power%20BI-000000?style=flat-square&logo=powerbi&logoColor=F2C811)
+![AWS](https://img.shields.io/badge/-AWS-000000?style=flat-square&logo=amazonaws&logoColor=FF9900)
+![Git](https://img.shields.io/badge/-Git-000000?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/-GitHub-000000?style=flat-square&logo=github&logoColor=FFFFFF)
+![Linux](https://img.shields.io/badge/-Linux-000000?style=flat-square&logo=linux&logoColor=FCC624)
+![Windows](https://img.shields.io/badge/-Windows-000000?style=flat-square&logo=windows&logoColor=0078D6)
+![VS Code](https://img.shields.io/badge/-VS%20Code-000000?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
+![Visual Studio](https://img.shields.io/badge/-Visual%20Studio-000000?style=flat-square&logo=visualstudio&logoColor=5C2D91)
+![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=FE315D)
+ 
+</div>
+## ◈ Habilidades blandas
+ 
+`Adaptabilidad` · `Aprendizaje rápido` · `Pensamiento analítico` · `Comunicación efectiva` · `Toma de decisiones responsable` · `Actitud positiva`
+ 
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,50:2563EB,100:7C3AED&height=4" width="100%"/>
+</div>
+
 ## ✺ Actualmente aprendiendo
 
 - **JavaScript** y desarrollo web (HTML/CSS) más allá de lo básico
@@ -39,7 +83,10 @@ Vengo de una formación técnica amplia gracias a certificaciones en **Cisco Net
 
 Buscando una oportunidad como **practicante o desarrollador Jr.** donde pueda seguir fortaleciendo mis habilidades en desarrollo backend y en la nube, aportando mi capacidad de aprendizaje rápido, pensamiento analítico y compromiso con la mejora continua.
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,50:2563EB,100:7C3AED&height=4" width="100%"/>
+</div>
+
 
 <div align="center">
 
