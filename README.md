@@ -10,7 +10,7 @@
 
 [![Email](https://img.shields.io/badge/EMAIL-2563EB?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A)](mailto:jesus.uc@tecdesoftware.com)
 [![GitHub](https://img.shields.io/badge/GITHUB-6366F1?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A)](https://github.com/JesusUc18)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0EA5E9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A)](https://linkedin.com/in/omar-uc)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0EA5E9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A)](https://linkedin.com/in/ucjesus18)
 [![Ubicación](https://img.shields.io/badge/KANAS%C3%8DN%2C%20YUCAT%C3%81N-8B5CF6?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0F172A)]()
 
 </div>
